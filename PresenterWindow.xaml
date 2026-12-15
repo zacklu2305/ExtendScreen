@@ -1,0 +1,21 @@
+<Window x:Class="ExtendScreen.PresenterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ExtendScreen - Projector"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Background="Black"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Focusable="False"
+        IsHitTestVisible="False">
+    <Grid x:Name="RootGrid" Background="Black">
+        <Image x:Name="WallpaperImage"
+               Stretch="UniformToFill"
+               Visibility="Collapsed"/>
+        <Image x:Name="FrozenFrameImage"
+               Stretch="Uniform"
+               Visibility="Collapsed"/>
+    </Grid>
+</Window>

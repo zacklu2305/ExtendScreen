@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.exe
+*.zip
+.dotnet/
+dotnet/
+dotnet-sdk*/
+tools/
+temp/
+tmp/
